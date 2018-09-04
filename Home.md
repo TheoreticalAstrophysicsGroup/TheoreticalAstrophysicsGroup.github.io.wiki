@@ -3,7 +3,7 @@
 ## Contents
 
 
-## Introduction [#p731b77a]
+## Introduction
 
 This page is still a skeleton and will be filled in in the near future.
 
@@ -74,10 +74,9 @@ The posts in the categories have different data structures which are described b
 
 * fork and pull requests
 
-### Building on Travis [#f33d8833]
+### Building on Travis
 
-### Deploying with dploy.io [#fc1c3f2c]
-
+### Deploying with dploy.io
 
 ## Reference Links [#w50ec273]
 
@@ -91,48 +90,3 @@ The posts in the categories have different data structures which are described b
 - CSS3 features: http://tutorialzine.com/2013/10/12-awesome-css3-features-you-can-finally-use/
 
 ## Roadmap [#o663ae2f]
-
-+ News
--- Make it like featured
---- layout: ingle_news
---- layout: news.html
--- Items
---- 学振
---- Old news from webpage
-+ Conferences
--- 天文学会
--- Alumni
--- BH symposium
--- Tentaikeisei
--- Tanabata
-+ Research Achievements page and posts
--- script
--- layout-single
--- layout
--- readmore in Research topics page
---- Use tags? or extra category?
-+ Individual member page
--- Make members into a category
--- Use user template from open mind
-+ Include link to 日本天文学会 
-+ Archives page
--- categories by date
-+ Tags page
--- category posts by tags
-+ Breadcrumbs
-+ Pagination
--- Move folders: _posts under each category
-+ View tab with different views
--- Long, medium, short
--- Sort by...
--- Create an aggregation page for each view
-+ Astro-Internal?
-+ Improve Japanese fonts
--- http://www.wazu.jp/gallery/Fonts_Japanese.html
--- http://mplus-fonts.sourceforge.jp/webfonts/
-+ Search (plugin)
-+ Category-specific search (?)
-+ Fly-through LSS carousel image
-+ Continuous integration and collaboration through Trevis and GitHub.
-+ Complete this guide
--- Differentiate between contrib/dev/workflow guides
