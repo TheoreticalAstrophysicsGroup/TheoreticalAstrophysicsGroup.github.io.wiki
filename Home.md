@@ -59,7 +59,7 @@ Note how `en` is both contained in the `lang` variable and as a category. Other 
 
 ### News
 
-### Seminars
+### Colloquia
 
 ### Uchu-forum
 
@@ -68,7 +68,6 @@ Note how `en` is both contained in the `lang` variable and as a category. Other 
 ### Featured
 
 ### Publications
-
 
 ### Projects
 
@@ -91,7 +90,7 @@ footnote:
 
 * Use a single space between first and last name under `name`
 * Remember to enclose the `homepage` url in ` " ` otherwise the colon will mess things up.
-* `position` is one of `professor`, `associate_professor`, `lecturer`, assistant_professor`, `postdoc`, `postdoc_student`, `admin_assistant`, `d5`, `d4`, `d3`, `d2`, `d1`, `research_student`, `m3`, `m2`, `m1`, `y4`
+* `position` is one of `professor`, `associate_professor`, `lecturer`, `assistant_professor`, `postdoc`, `postdoc_student`, `admin_assistant`, `d5`, `d4`, `d3`, `d2`, `d1`, `research_student`, `m3`, `m2`, `m1`, `y4`
 * `order` is required for staff who have the same position, so that the webpage compiler knows which person to put first. Simply use integer numbers to set order.
 * `roles` is not used yet in the webpage
 
