@@ -22,29 +22,34 @@ This page is still a skeleton and will be filled in in the near future.
 
 ## Static pages
 
-## Categories
+## Categories - an overview
 
 In total, there are eight categories of posts, which, in Jekyll are treated in the manner of blogs, rather than static pages. The following is a brief description of each category:
 
-- *News*: Each post contains a news article with any number of pictures.
-- *Seminars*: Each post contains information about the irregularly held seminar talks by external speakers.
-- *Uchu-forum*: Each post contains information about the monthly Uchu-forum talk, and speaker.
-- *Conferences*: Each post contains information about a conference, workshop, meeting held here, abroad, or domestically. The Conferences page lists the posts according to where and when they are held.
-- *Featured*: Each post is a Featured article, which describes some research achievement in layman's language, using any number of figures.
-- *Publications*: Each post is a paper published by our group. These are collected and listed by year in the Publications page.
-- *Annual Reports*: Each post is the annual report published annually by our group. These are collected and listed by year in the Annual Reports page.
-- *Projects*: Each post is a project led by a member of our group. These are collected and listed by year in the Projects page.
+- *Achievements*: Each post is a paper published by our group. These are collected and listed by year in the Publications page. There is a helper script in the [`TAG_papers`](https://github.com/TheoreticalAstrophysicsGroup/TAG_papers/) repository that can generate posts from ADS and arXiv automatically. It is recommended to run this at least once a year.
+- *Colloquia*: Each post contains information about the irregularly held colloquium talks by external speakers. They are also referred in our group as 「臨時コロキウム」. These posts can be created automatically, if the speaker can fill in the the `[speaker_form](https://www2.ccs.tsukuba.ac.jp/Astro/events/speakers_form/)` in our webpage. It is highly recommended to do request speakers to fill in this form.
+- *Conferences*: Each post contains information about a conference, workshop, meeting held here, abroad, or domestically. The Conferences page lists the posts according to where and when they are held. The Tentaikeisei pages feature here, but in recent years, this category has been difficult to maintain so may become deprecated soon.
+- *Featured*: Each post is a Featured article, which describes some research achievement in layman's language, using any number of figures. Posts should be regularly written by postdocs, PhD students, and Master students who have authored papers.
 - *Members*: This is a Jekyll collection (rather than posts of a category). Data and information about members. Each post is a member profile, and the posts are collected to construct the Members page.
+- *News*: Each post contains a news article with any number of pictures. Posts should be created regularly whenever there is something to share.
+- *Projects*: Each post is a project led by a member of our group. These are collected and listed by year in the Projects page. Every member of staff, post-docs, and PhD students should write a few posts about ongoing projects.
+- *Uchu-forum*: Each post contains information about the monthly Uchu-forum talk, and speaker. These posts can be created automatically, if the speaker can fill in the the `[speaker_form](https://www2.ccs.tsukuba.ac.jp/Astro/events/speakers_form/)` in our webpage. It is highly recommended to do request speakers to fill in this form.
 
-In addition, each post needs to specify en or ja as a category, e.g.
+## Categories - yaml frontmatter
+
+The posts in the categories have different data structures which are described below. However, one part common in all in the yaml frontmatter is the following:
 
 ```yaml
+title: The big news of today
+lang: en
+
 categories:
   - news
   - en
 ```
 
-The posts in the categories have different data structures which are described below
+Note how `en` is both contained in the `lang` variable and as a category. Other than this, the categories for which there are posts, vary substantially in what can be or is required in their yaml frontmatter. The body of the files are written in html, and the extention of the post files, should, therefore also be `.html`.
+
 
 ### News
 
@@ -58,12 +63,15 @@ The posts in the categories have different data structures which are described b
 
 ### Publications
 
-### Annual reports
 
 ### Projects
 
 ### Members
 
+
+## A note on annual reports
+
+PDF of annual reports by our group are collected in `assets/doc/annual_reports/` and listed on the `achievements/` page. We also collect them in our internal group Puki wiki (see bottom of main group wiki page).
 
 ## Version control, Build and Deployment
 
