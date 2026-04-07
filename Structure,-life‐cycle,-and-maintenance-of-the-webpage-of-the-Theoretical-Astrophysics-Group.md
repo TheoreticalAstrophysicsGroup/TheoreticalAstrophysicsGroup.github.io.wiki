@@ -1,7 +1,6 @@
-# Structure, life-cycle, and maintenance of the webpage of the Theoretical Astrophysics Group at the Center for Computational Sciences, University of Tsukuba
+# Overview
 
 ## Contents
-
 
 ## Introduction
 
