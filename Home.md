@@ -24,16 +24,22 @@ This page is still a skeleton and will be filled in in the near future.
 
 ## Categories - an overview
 
-In total, there are eight categories of posts, which, in Jekyll are treated in the manner of blogs, rather than static pages. The following is a brief description of each category:
+In total, there are seven categories of posts, which, in Jekyll are treated in the manner of blogs, rather than static pages. There is also one collection (members).
 
-- *Achievements*: Each post is a paper published by our group. These are collected and listed by year in the Publications page. There is a helper script in the [`TAG_papers`](https://github.com/TheoreticalAstrophysicsGroup/TAG_papers/) repository that can generate posts from ADS and arXiv automatically. It is recommended to run this at least once a year.
-- *Colloquia*: Each post contains information about the irregularly held colloquium talks by external speakers. They are also referred in our group as 「臨時コロキウム」. These posts can be created automatically, if the speaker can fill in the the [`speaker_form`](https://www2.ccs.tsukuba.ac.jp/Astro/events/speakers_form/) in our webpage. It is highly recommended to do request speakers to fill in this form.
-- *Conferences*: Each post contains information about a conference, workshop, meeting held here, abroad, or domestically. The Conferences page lists the posts according to where and when they are held. The Tentaikeisei pages feature here, but in recent years, this category has been difficult to maintain so may become deprecated soon.
-- *Featured*: Each post is a Featured article, which describes some research achievement in layman's language, using any number of figures. Posts should be regularly written by postdocs, PhD students, and Master students who have authored papers.
-- *Members*: This is a Jekyll collection (rather than posts of a category). Data and information about members. Each post is a member profile, and the posts are collected to construct the Members page.
-- *News*: Each post contains a news article with any number of pictures. Posts should be created regularly whenever there is something to share.
-- *Projects*: Each post is a project led by a member of our group. These are collected and listed by year in the Projects page. Every member of staff, post-docs, and PhD students should write a few posts about ongoing projects.
-- *Uchu-forum*: Each post contains information about the monthly Uchu-forum talk, and speaker. These posts can be created automatically, if the speaker can fill in the the [`speaker_form`](https://www2.ccs.tsukuba.ac.jp/Astro/events/speakers_form/) in our webpage. It is highly recommended to do request speakers to fill in this form.
+Every category has a static page at `<category_name>/en/` and `<category_name>/ja/` that lists all posts of that category. The layout for that category is called `<category_name>.html`. The individual posts of a category are rendered through the layout `single_<category_name>.html`. 
+
+The members collection is rendered as a table of members through the `members.html` layout.
+
+The following is a brief description of each category:
+
+- **Achievements**: Each post is a paper published by our group. These are collected and listed by year in the Publications page. There is a helper script in the [`TAG_papers`](https://github.com/TheoreticalAstrophysicsGroup/TAG_papers/) repository that can generate posts from ADS and arXiv automatically. It is recommended to run this at least once a year.
+- **Colloquia**: Each post contains information about the irregularly held colloquium talks by external speakers. They are also referred in our group as 「臨時コロキウム」. These posts can be created automatically, if the speaker can fill in the the [`speaker_form`](https://www2.ccs.tsukuba.ac.jp/Astro/events/speakers_form/) in our webpage. It is highly recommended to do request speakers to fill in this form.
+- **Conferences**: Each post contains information about a conference, workshop, meeting held here, abroad, or domestically. The Conferences page lists the posts according to where and when they are held. The Tentaikeisei pages feature here, but in recent years, this category has been difficult to maintain so may become deprecated soon.
+- **Featured**: Each post is a Featured article, which describes some research achievement in layman's language, using any number of figures. Posts should be regularly written by postdocs, PhD students, and Master students who have authored papers.
+- **Members**: This is a Jekyll collection (rather than posts of a category). Data and information about members. Each post is a member profile, and the posts are collected to construct the Members page. The data is collected through a form in `members/membersform/`, which is processed with a script in the [`TAG_members`](https://github.com/TheoreticalAstrophysicsGroup/TAG_members/) repository.
+- **News**: Each post contains a news article with any number of pictures. Posts should be created regularly whenever there is something to share.
+- **Projects**: Each post is a project led by a member of our group. These are collected and listed by year in the Projects page. Every member of staff, post-docs, and PhD students should write a few posts about ongoing projects.
+- **Uchu-forum**: Each post contains information about the monthly Uchu-forum talk, and speaker. These posts can be created automatically, if the speaker can fill in the the [`speaker_form`](https://www2.ccs.tsukuba.ac.jp/Astro/events/speakers_form/) in our webpage. It is highly recommended to do request speakers to fill in this form.
 
 ## Categories - yaml frontmatter
 
@@ -68,6 +74,28 @@ Note how `en` is both contained in the `lang` variable and as a category. Other 
 
 ### Members
 
+Members are a collection stored in `_members/ja/` and `_members/en/`. The yaml keys are:
+
+```yaml
+name: 
+position: 
+order: 
+email: 
+tel: 
+homepage: ""
+research: 
+roles: 
+profile_pic: 
+footnote: 
+```
+
+* Use a single space between first and last name under `name`
+* Remember to enclose the `homepage` url in ` " ` otherwise the colon will mess things up.
+* `position` is one of `professor`, `associate_professor`, `lecturer`, assistant_professor`, `postdoc`, `postdoc_student`, `admin_assistant`, `d5`, `d4`, `d3`, `d2`, `d1`, `research_student`, `m3`, `m2`, `m1`, `y4`
+* `order` is required for staff who have the same position, so that the webpage compiler knows which person to put first. Simply use integer numbers to set order.
+* `roles` is not used yet in the webpage
+
+Every year in April, the data of all members (not just new members) can be collected through a form in `members/membersform/`, which is processed with a script in the [`TAG_members`](https://github.com/TheoreticalAstrophysicsGroup/TAG_members/) repository.
 
 ## A note on annual reports
 
